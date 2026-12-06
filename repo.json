@@ -1,29 +1,36 @@
 [
   {
     "Author": "Ozvin",
-    "Name": "Mog Playlist Helper",
+    "Name": "MogPlaylistHelper",
     "InternalName": "MogPlaylistHelper",
     "AssemblyVersion": "1.0.0.0",
-    "Description": "管理 Penumbra 音乐模组的图形界面：搜索模组、浏览歌单、试听、替换、删除、新增歌曲。音频自动转成 OGG 并打包进 SCD。",
-    "Punchline": "给 Penumbra 音乐模组做歌单。",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Description": "莫古歌单助手-轻松管理你Penumbra上的音乐类MOD\n一键新增 替换 删除 歌单里的音乐，导入后重载一下当前MOD。\n默认使用选择歌单里已经存在的第一个scd文件为底来进行操作，并不支持凭空给动作MOD加音乐！\n",
+    "Punchline": "给弹琴唱歌音箱类音乐类MOD添加新曲目。",
     "RepoUrl": "https://github.com/Ozvin/DalamudPlugin",
     "DownloadLinkInstall": "https://github.com/Ozvin/DalamudPlugin/releases/download/v1/MogPlaylistHelper.zip",
     "DownloadLinkUpdate": "https://github.com/Ozvin/DalamudPlugin/releases/download/v1/MogPlaylistHelper.zip",
-    "DalamudApiLevel": 15,
-    "ApplicableVersion": "any",
-    "Tags": ["utility", "audio", "penumbra"],
+    "Tags": [
+      "utility",
+      "audio",
+      "penumbra",
+      "工具",
+      "音乐",
+      "幻化"
+    ],
     "CategoryTags": ["utility"],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "首次发布：模组搜索、歌单管理、试听与导入。"
+    "Changelog": ""
   },
   {
-    "Author": "Coasted-create / 汉化 Ozvin",
-    "Name": "Mod Closet 2 (简体中文)",
+    "Author": "Coasted-create,Ozvin",
+    "Name": "Mod Closet 2(汉化)",
     "InternalName": "ModCloset2",
     "AssemblyVersion": "0.8.1.1",
-    "Description": "【简体中文汉化版】把 Penumbra 模组整理成衣橱：选择部位、点击模组即可试穿。必须同时安装 Penumbra 与 Glamourer。命令：/closet2",
-    "Punchline": "把 Penumbra 模组当成衣橱来用（汉化版）。",
+    "Description": "把 Penumbra 模组整理成衣橱：选择部位、点击模组即可试穿。必须同时安装 Penumbra 与 Glamourer。/n命令：/closet2",
+    "Punchline": "把 Penumbra 模组当成衣橱来用。",
     "RepoUrl": "https://github.com/Coasted-create/ModCloset2",
     "DownloadLinkInstall": "https://github.com/Ozvin/DalamudPlugin/releases/download/v1/ModCloset2.zip",
     "DownloadLinkUpdate": "https://github.com/Ozvin/DalamudPlugin/releases/download/v1/ModCloset2.zip",
@@ -33,6 +40,6 @@
     "CategoryTags": null,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "汉化：界面文本翻译为简体中文（755 条），语言菜单新增「简体中文」。"
+    "Changelog": "语言菜单新增「简体中文」。"
   }
 ]
