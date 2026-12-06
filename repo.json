@@ -31,8 +31,8 @@
     "Description": "把 Penumbra 模组整理成衣橱：选择部位、点击模组即可试穿。\n必须同时安装 Penumbra 与 Glamourer。\n命令：/closet2",
     "Punchline": "把 Penumbra 模组当成衣橱来用。",
     "RepoUrl": "https://github.com/Coasted-create/ModCloset2",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Ozvin/DalamudPlugin/raw/main/plugins/ModCloset2/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Ozvin/DalamudPlugin/raw/main/plugins/ModCloset2/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Ozvin/DalamudPlugin/raw/main/Plugins/ModCloset2/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Ozvin/DalamudPlugin/raw/main/Plugins/ModCloset2/latest.zip",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Tags": [
