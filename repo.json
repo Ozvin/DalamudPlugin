@@ -15,6 +15,7 @@
       "utility",
       "audio",
       "penumbra",
+      "mod"，
       "工具",
       "音乐",
       "幻化"
@@ -36,10 +37,14 @@
     "DownloadLinkUpdate": "https://github.com/Ozvin/DalamudPlugin/releases/download/v1/ModCloset2.zip",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Tags": ["penumbra", "glamourer", "mods", "wardrobe"],
-    "CategoryTags": null,
+    "Tags": ["penumbra",
+      "glamourer",
+      "mods",
+      "wardrobe"
+    ],
+    "CategoryTags": ["utility"],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "语言菜单新增「简体中文」。"
+    "Changelog": "新增「简体中文」。"
   }
 ]
